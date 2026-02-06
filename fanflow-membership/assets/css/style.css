@@ -1,0 +1,355 @@
+/* FanFlow Membership Plugin Styles */
+
+:root {
+    --primary-pink: #ff006e;
+    --primary-cyan: #00f5ff;
+    --bg-dark: #0a0e27;
+    --card-bg: #1a1f3a;
+    --border-color: #2a3f5f;
+    --text-primary: #ffffff;
+    --text-secondary: #b0b8c8;
+    --glow-pink: 0 0 20px rgba(255, 0, 110, 0.5);
+    --glow-cyan: 0 0 20px rgba(0, 245, 255, 0.5);
+}
+
+/* Pricing Table */
+.fanflow-pricing-table {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.pricing-card {
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.pricing-card:hover {
+    border-color: var(--primary-cyan);
+    box-shadow: var(--glow-cyan);
+}
+
+.pricing-card.premium {
+    border-color: var(--primary-pink);
+    transform: scale(1.05);
+}
+
+.pricing-card.premium:hover {
+    box-shadow: var(--glow-pink);
+}
+
+.pricing-card h3 {
+    color: var(--primary-cyan);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.pricing-card.premium h3 {
+    color: var(--primary-pink);
+}
+
+.pricing-card .price {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-cyan);
+    margin-bottom: 0.5rem;
+}
+
+.pricing-card.premium .price {
+    color: var(--primary-pink);
+}
+
+.pricing-card .price span {
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+.pricing-card p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.pricing-card ul {
+    list-style: none;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.pricing-card ul li {
+    color: var(--text-secondary);
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.pricing-card ul li:last-child {
+    border-bottom: none;
+}
+
+.fanflow-subscribe-btn {
+    width: 100%;
+    padding: 12px 24px;
+    background-color: var(--primary-cyan);
+    color: var(--bg-dark);
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pricing-card.premium .fanflow-subscribe-btn {
+    background-color: var(--primary-pink);
+}
+
+.fanflow-subscribe-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 245, 255, 0.3);
+}
+
+.pricing-card.premium .fanflow-subscribe-btn:hover {
+    box-shadow: 0 8px 16px rgba(255, 0, 110, 0.3);
+}
+
+/* Dashboard */
+.fanflow-dashboard {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.dashboard-header h2 {
+    color: var(--primary-cyan);
+    margin-bottom: 0.5rem;
+}
+
+.dashboard-header p {
+    color: var(--text-secondary);
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.stat-card {
+    background-color: rgba(0, 245, 255, 0.05);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.stat-card h4 {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+    color: var(--primary-cyan);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.dashboard-section {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.dashboard-section h3 {
+    color: var(--primary-cyan);
+    margin-bottom: 1rem;
+}
+
+.notifications-list,
+.platforms-list {
+    list-style: none;
+    padding: 0;
+}
+
+.notifications-list li,
+.platforms-list li {
+    background-color: rgba(0, 245, 255, 0.05);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.notifications-list strong,
+.platforms-list strong {
+    color: var(--primary-cyan);
+}
+
+.notifications-list p,
+.platforms-list p {
+    color: var(--text-secondary);
+    margin: 0.5rem 0;
+}
+
+.notifications-list small,
+.platforms-list small {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+/* Subscription Status */
+.fanflow-subscription-status {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.fanflow-subscription-status h3 {
+    color: var(--primary-cyan);
+    margin-bottom: 1rem;
+}
+
+.fanflow-subscription-status table {
+    width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.fanflow-subscription-status table tr {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.fanflow-subscription-status table td {
+    padding: 0.75rem 0;
+    color: var(--text-secondary);
+}
+
+.fanflow-subscription-status table td:first-child {
+    font-weight: 600;
+    color: var(--text-primary);
+    width: 40%;
+}
+
+.fanflow-cancel-subscription-btn,
+.fanflow-reactivate-subscription-btn {
+    width: 100%;
+    padding: 12px 24px;
+    background-color: var(--primary-pink);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.fanflow-cancel-subscription-btn:hover,
+.fanflow-reactivate-subscription-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(255, 0, 110, 0.3);
+}
+
+/* Payment Form */
+.fanflow-payment-form {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2rem;
+    max-width: 500px;
+    margin: 2rem auto;
+}
+
+.fanflow-payment-form h3 {
+    color: var(--primary-cyan);
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    background-color: rgba(0, 245, 255, 0.05);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    color: var(--text-primary);
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-cyan);
+    box-shadow: var(--glow-cyan);
+}
+
+.form-group input::placeholder {
+    color: var(--text-secondary);
+}
+
+#card-element {
+    padding: 12px;
+    background-color: rgba(0, 245, 255, 0.05);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    color: var(--text-primary);
+}
+
+.fanflow-submit-btn {
+    width: 100%;
+    padding: 12px 24px;
+    background-color: var(--primary-cyan);
+    color: var(--bg-dark);
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.fanflow-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--glow-cyan);
+}
+
+.fanflow-submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .fanflow-pricing-table {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-card.premium {
+        transform: scale(1);
+    }
+
+    .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fanflow-payment-form {
+        padding: 1.5rem;
+    }
+}
